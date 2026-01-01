@@ -1,0 +1,203 @@
+[
+  {
+    "ContainingType": "KamsController",
+    "Method": "GetByAadhar",
+    "RelativePath": "api/Kams/getByAadhar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AadharRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KamsController",
+    "Method": "GetByAadhar",
+    "RelativePath": "api/Kams/kgid_No",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "kgidRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KamsController",
+    "Method": "nonkgid",
+    "RelativePath": "api/Kams/non_kgid_No",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "kgidRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "panchayath.Controllers.namemismatchController",
+    "Method": "CompareNames",
+    "RelativePath": "api/namemismatch/name_mismatch",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "panchayath.Controllers.NameComparisonRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Kamsproject.Controllers.RecordController",
+    "Method": "AddRecord1",
+    "RelativePath": "api/Record",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "record",
+        "Type": "Kamsproject.Model.Record",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Kamsproject.Controllers.RecordController",
+    "Method": "GetRecords",
+    "RelativePath": "api/Record",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Kamsproject.Model.Record, Kamsproject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Kamsproject.Controllers.WCDController",
+    "Method": "Growth_Monitoring",
+    "RelativePath": "api/WCD/Growth_Monitoring_API",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reqDTO",
+        "Type": "Kamsproject.Model.Growth_Monitoring",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Kamsproject.Controllers.WCDController",
+    "Method": "Hot_Cooked_Meal",
+    "RelativePath": "api/WCD/Hot_Cooked_Meal_API",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reqDTO",
+        "Type": "Kamsproject.Model.HotCookedMeal",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Kamsproject.Controllers.WCDController",
+    "Method": "Lactating_Mothers_Listing",
+    "RelativePath": "api/WCD/Lactating_Mothers_Listing_API",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reqDTO",
+        "Type": "Kamsproject.Model.Lactating_Mothers_Listing",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Kamsproject.Controllers.WCDController",
+    "Method": "Pregnant_Women_Listing",
+    "RelativePath": "api/WCD/Pregnant_Women_Listing_API",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reqDTO",
+        "Type": "Kamsproject.Model.Pregnant_Women_Listing",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Kamsproject.Controllers.WCDController",
+    "Method": "Take_Home_Ration",
+    "RelativePath": "api/WCD/Take_Home_Ration_API",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reqDTO",
+        "Type": "Kamsproject.Model.TakeHomeRationAPI",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "panchayath.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[panchayath.WeatherForecast, Kamsproject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Meghashree\\KAMS\\kamsproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93BD2AF7-C075-4064-B4B6-5B448205434F}|Kamsproject.csproj|c:\\meghashree\\kams\\kamsproject\\model\\record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93BD2AF7-C075-4064-B4B6-5B448205434F}|Kamsproject.csproj|solutionrelative:model\\record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93BD2AF7-C075-4064-B4B6-5B448205434F}|Kamsproject.csproj|c:\\meghashree\\kams\\kamsproject\\controllers\\recordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93BD2AF7-C075-4064-B4B6-5B448205434F}|Kamsproject.csproj|solutionrelative:controllers\\recordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93BD2AF7-C075-4064-B4B6-5B448205434F}|Kamsproject.csproj|c:\\meghashree\\kams\\kamsproject\\controllers\\kamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93BD2AF7-C075-4064-B4B6-5B448205434F}|Kamsproject.csproj|solutionrelative:controllers\\kamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93BD2AF7-C075-4064-B4B6-5B448205434F}|Kamsproject.csproj|c:\\meghashree\\kams\\kamsproject\\model\\kamsapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93BD2AF7-C075-4064-B4B6-5B448205434F}|Kamsproject.csproj|solutionrelative:model\\kamsapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "kamsapi.cs",
+              "DocumentMoniker": "C:\\Meghashree\\KAMS\\kamsproject\\Model\\kamsapi.cs",
+              "RelativeDocumentMoniker": "Model\\kamsapi.cs",
+              "ToolTip": "C:\\Meghashree\\KAMS\\kamsproject\\Model\\kamsapi.cs",
+              "RelativeToolTip": "Model\\kamsapi.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA6wB8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T05:31:21.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Record.cs",
+              "DocumentMoniker": "C:\\Meghashree\\KAMS\\kamsproject\\Model\\Record.cs",
+              "RelativeDocumentMoniker": "Model\\Record.cs",
+              "ToolTip": "C:\\Meghashree\\KAMS\\kamsproject\\Model\\Record.cs",
+              "RelativeToolTip": "Model\\Record.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T07:14:18.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RecordController.cs",
+              "DocumentMoniker": "C:\\Meghashree\\KAMS\\kamsproject\\Controllers\\RecordController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RecordController.cs",
+              "ToolTip": "C:\\Meghashree\\KAMS\\kamsproject\\Controllers\\RecordController.cs",
+              "RelativeToolTip": "Controllers\\RecordController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAiwEYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T06:56:19.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KamsController.cs",
+              "DocumentMoniker": "C:\\Meghashree\\KAMS\\kamsproject\\Controllers\\KamsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\KamsController.cs",
+              "ToolTip": "C:\\Meghashree\\KAMS\\kamsproject\\Controllers\\KamsController.cs",
+              "RelativeToolTip": "Controllers\\KamsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T05:58:37.971Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
